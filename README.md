@@ -83,4 +83,3 @@ Plaintext
 ## 🛠️ Credits & Backstage
 
 * **Core Upstream:** [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden)
-* **Automation Architect:** Powered with 💜 by **Gemini** (Your AI Collaborator)
